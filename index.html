@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
@@ -48,13 +48,80 @@
             </li>
           </ul>
         </address>
+        <button class="burger-btn" type="button">
+          <svg class="burger-icon" width="24" height="24">
+            <use href="./images/icons.svg#icon-burger-icon"></use>
+          </svg>
+        </button>
       </div>
     </header>
+    <div class="mobile-menu">
+      <div class="container mobile-menu-container">
+        <button class="menu-close-btn" type="button" aria-label="close menu">
+          <svg class="modal-close-icon" width="8" height="8">
+            <use href="./images/icons.svg#icon-close"></use>
+          </svg>
+        </button>
+        <nav class="mobile-nav">
+          <ul class="nav-list mobile-nav-list">
+            <li class="nav-item">
+              <a class="nav-link current" href="./index.html">Studio</a>
+            </li>
+            <li class="nav-item"><a class="nav-link" href="#">Portfolio</a></li>
+            <li class="nav-item"><a class="nav-link" href="#">Contacts</a></li>
+          </ul>
+        </nav>
+        <address class="mobile-contacts">
+          <ul class="contacts-list mobile-contacts-list">
+            <li class="contacts-item">
+              <a class="contacts-link" href="tel:+110001111111"
+                >+11 (000) 111-11-11</a
+              >
+            </li>
+            <li class="contacts-item">
+              <a class="contacts-link accent" href="mailto:info@devstudio.com"
+                >info@devstudio.com</a
+              >
+            </li>
+          </ul>
+        </address>
+        <ul class="social-list mobile-social-list">
+          <li class="social-item">
+            <a class="social-link" href="#" aria-label="Instagram">
+              <svg class="social-icon" width="24" height="24">
+                <use href="./images/icons.svg#icon-instagram"></use>
+              </svg>
+            </a>
+          </li>
+          <li class="social-item">
+            <a class="social-link" href="#" aria-label="Twitter">
+              <svg class="social-icon" width="24" height="24">
+                <use href="./images/icons.svg#icon-twitter"></use>
+              </svg>
+            </a>
+          </li>
+          <li class="social-item">
+            <a class="social-link" href="#" aria-label="Facebook">
+              <svg class="social-icon" width="24" height="24">
+                <use href="./images/icons.svg#icon-facebook"></use>
+              </svg>
+            </a>
+          </li>
+          <li class="social-item">
+            <a class="social-link" href="#" aria-label="Linkedin">
+              <svg class="social-icon" width="24" height="24">
+                <use href="./images/icons.svg#icon-linkedin"></use>
+              </svg>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
     <main>
       <section class="hero-section">
         <div class="container">
           <h1 class="hero-title">Effective Solutions for Your Business</h1>
-          <button type="button" class="hero-button">Order Service</button>
+          <button type="button" class="hero-btn">Order Service</button>
         </div>
       </section>
       <section class="features-section section">
@@ -67,8 +134,8 @@
                   <use href="./images/icons.svg#icon-antenna"></use>
                 </svg>
               </div>
-              <h3>Strategy</h3>
-              <p>
+              <h3 class="features-subtitle">Strategy</h3>
+              <p class="features-text">
                 Our goal is to identify the business problem to walk away with
                 the perfect and creative solution.
               </p>
@@ -79,8 +146,8 @@
                   <use href="./images/icons.svg#icon-clock"></use>
                 </svg>
               </div>
-              <h3>Punctuality</h3>
-              <p>
+              <h3 class="features-subtitle">Punctuality</h3>
+              <p class="features-text">
                 Bring the key message to the brand's audience for the best price
                 within the shortest possible time.
               </p>
@@ -91,8 +158,8 @@
                   <use href="./images/icons.svg#icon-diagram"></use>
                 </svg>
               </div>
-              <h3>Diligence</h3>
-              <p>
+              <h3 class="features-subtitle">Diligence</h3>
+              <p class="features-text">
                 Research and confirm brands with the strongest digital growth
                 opportunities and minimize risk.
               </p>
@@ -103,8 +170,8 @@
                   <use href="./images/icons.svg#icon-astronaut"></use>
                 </svg>
               </div>
-              <h3>Technologies</h3>
-              <p>
+              <h3 class="features-subtitle">Technologies</h3>
+              <p class="features-text">
                 Design practice focused on digital experiences. We bring forth a
                 deep passion for problem-solving.
               </p>
@@ -118,7 +185,11 @@
           <ul class="team-list">
             <li class="team-card">
               <img
-                src="./images/team-img-1.jpg"
+                src="./images/img-mark-1x.jpg"
+                srcset="
+                  ./images/img-mark-1x.jpg 1x,
+                  ./images/img-mark-2x.jpg 2x
+                "
                 width="264"
                 height="260"
                 alt="photo of Mark Guerrero"
@@ -160,7 +231,8 @@
             </li>
             <li class="team-card">
               <img
-                src="./images/team-img-2.jpg"
+                src="./images/img-tom-1x.jpg"
+                srcset="./images/img-tom-1x.jpg 1x, ./images/img-tom-2x.jpg 2x"
                 width="264"
                 height="260"
                 alt="photo of Tom Ford"
@@ -202,7 +274,11 @@
             </li>
             <li class="team-card">
               <img
-                src="./images/team-img-3.jpg"
+                src="./images/img-camila-1x.jpg"
+                srcset="
+                  ./images/img-camila-1x.jpg 1x,
+                  ./images/img-camila-2x.jpg 2x
+                "
                 width="264"
                 height="260"
                 alt="photo of Camila Garcia"
@@ -244,7 +320,11 @@
             </li>
             <li class="team-card">
               <img
-                src="./images/team-img-4.jpg"
+                src="./images/img-daniel-1x.jpg"
+                srcset="
+                  ./images/img-daniel-1x.jpg 1x,
+                  ./images/img-daniel-2x.jpg 2x
+                "
                 width="264"
                 height="260"
                 alt="photo of Daniel Wilson"
@@ -294,7 +374,11 @@
             <li class="portfolio-card">
               <div class="portfolio-thumb">
                 <img
-                  src="./images/portfolio-1.jpg"
+                  src="./images/img-portfolio-bank1x-1.jpg"
+                  srcset="
+                    ./images/img-portfolio-bank1x-1.jpg 1x,
+                    ./images/img-portfolio-bank2x-1.jpg 2x
+                  "
                   alt="Banking App screens"
                   width="360"
                   height="300"
@@ -313,7 +397,11 @@
             <li class="portfolio-card">
               <div class="portfolio-thumb">
                 <img
-                  src="./images/portfolio-2.jpg"
+                  src="./images/img-portfolio-cashless1x-2.jpg"
+                  srcset="
+                    ./images/img-portfolio-cashless1x-2.jpg 1x,
+                    ./images/img-portfolio-cashless2x-2.jpg 2x
+                  "
                   alt="Cashless Payment demo"
                   width="360"
                   height="300"
@@ -332,7 +420,11 @@
             <li class="portfolio-card">
               <div class="portfolio-thumb">
                 <img
-                  src="./images/portfolio-3.jpg"
+                  src="./images/img-portfolio-meditation1x-3.jpg"
+                  srcset="
+                    ./images/img-portfolio-meditation1x-3.jpg 1x,
+                    ./images/img-portfolio-meditation2x-3.jpg 2x
+                  "
                   alt="Meditation App UI design"
                   width="360"
                   height="300"
@@ -351,7 +443,11 @@
             <li class="portfolio-card">
               <div class="portfolio-thumb">
                 <img
-                  src="./images/portfolio-4.jpg"
+                  src="./images/img-portfolio-taxi1x-4.jpg"
+                  srcset="
+                    ./images/img-portfolio-taxi1x-4.jpg 1x,
+                    ./images/img-portfolio-taxi2x-4.jpg 2x
+                  "
                   alt="Taxi Service in-car view"
                   width="360"
                   height="300"
@@ -370,7 +466,11 @@
             <li class="portfolio-card">
               <div class="portfolio-thumb">
                 <img
-                  src="./images/portfolio-5.jpg"
+                  src="./images/img-portfolio-screen1x-5.jpg"
+                  srcset="
+                    ./images/img-portfolio-screen1x-5.jpg 1x,
+                    ./images/img-portfolio-screen2x-5.jpg 2x
+                  "
                   alt="Screen Illustrations samples"
                   width="360"
                   height="300"
@@ -389,7 +489,11 @@
             <li class="portfolio-card">
               <div class="portfolio-thumb">
                 <img
-                  src="./images/portfolio-6.jpg"
+                  src="./images/img-portfolio-online1x-6.jpg"
+                  srcset="
+                    ./images/img-portfolio-online1x-6.jpg 1x,
+                    ./images/img-portfolio-online2x-6.jpg 2x
+                  "
                   alt="Online Courses user example"
                   width="360"
                   height="300"
