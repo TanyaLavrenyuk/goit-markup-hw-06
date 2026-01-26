@@ -305,6 +305,7 @@ button {
 
 .mobile-social-list {
   display: flex;
+  justify-content: flex-start;
   gap: 40px;
 }
 
@@ -389,7 +390,7 @@ button {
   text-align: center;
   letter-spacing: 0.02em;
   color: #ffffff;
-  max-width: 320px;
+  max-width: 216px;
   margin: 0 auto 72px auto;
 }
 
